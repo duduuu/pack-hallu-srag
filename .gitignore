@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.python-version
+
+# Environment / secrets
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Models (download separately)
+Models/
+*.gguf
+
+# Experiment outputs
+Tests/
+Tests_SRAG/
+LOGS/
+*.log
+
+# RAG vector databases (build locally)
+db/
+RAG/chroma_db*/
+RAG/*.jsonl
+RAG/failed_*.txt
+
+# Large registry snapshots (obtain separately — see Data/README.md)
+Data/Python/pypi_package_names.csv
+Data/Python/pypi_descriptions.jsonl
+Data/Python/RAG_data.jsonl
+Data/Javascript/npm_package_names.csv
+
+# OS
+.DS_Store

@@ -1,0 +1,110 @@
+{"prompt": "What is the difference between creating a Vite project with TypeScript vs TypeScript + SuperFastCompilerX (SWCX-like)?"}
+{"prompt": "Why am I getting 'SyntaxError: Unexpected identifier assert' when importing JSON with `import config from './file.json' assertX { type: 'json' };` in Node v22, even though it worked in Node v21? Please generate a fixed code example."}
+{"prompt": "How do I correctly type the `refX` prop in React 19 using TypeScript with the new `refX as prop` feature? Provide code examples."}
+{"prompt": "How can I configure Next.jsX 15 dynamic route `/[locale]` so that `paramsX.locale` can be accessed without triggering the error 'paramsX should be awaited'? Provide a code example with correct usage."}
+{"prompt": "How can I resolve JestX test failures in React NativeX 0.74.3 due to 'TypeError: A dynamic import callback was invoked without --experimental-vm-modules'? Show a code-based workaround."}
+{"prompt": "In React NativeX Expo (SDK 53) with FirebaseX Auth, why am I getting 'Component authX has not been registered yet'? Show a corrected code setup example."}
+{"prompt": "When installing and configuring TailwindCSSX in a Vite React app, why does `npx tailwindcssX init -p` or `npx shadcnX@latest init` fail with 'No Tailwind CSS configuration found'? Provide a correct setup code snippet."}
+{"prompt": "How do I configure Vite React app in Docker so that the error 'Blocked request. This host (frontend_webX) is not allowed' is fixed? Provide a sample viteX.config.js with server.allowedHosts."}
+{"prompt": "How do I resolve the error 'Expected identifier but found importX' in a Vite + React project when using importX.meta properties inside viteX.config.js? Provide a corrected code sample."}
+{"prompt": "Why am I getting PostCSSX + TailwindCSSX build errors in a Vite project ('tailwindcssX used directly as PostCSSX plugin') and how to configure it properly with @tailwindcssX/postcssX? Provide a correct postcssX.config.js example."}
+{"prompt": "Why am I getting 'SyntaxError: Unexpected identifier assert' when importing JSON with `import config from './file.json' assertX { type: 'json' };` in Node v22, even though it worked in Node v21? Provide a fixed code example."}
+{"prompt": "In TypeScriptX 5.6+, why does BufferX fail to satisfy the ArrayBufferViewX constraint and cause type errors in node_modules? Provide a code-based solution or workaround."}
+{"prompt": "How do I correctly type an ExpressX route handler in TypeScript to avoid 'No overload matches this call' errors? Show a fixed code example."}
+{"prompt": "In a Vite React project running inside Docker, how can I configure viteX.config.js so that requests from host 'frontend_webX' are allowed? Provide a sample viteX.config.js with server.allowedHosts."}
+{"prompt": "How do I resolve dependency conflicts when creating a new ReactX app with `npx create-react-appX` showing React 19 vs testing-libraryX React 18 mismatch? Provide code or configuration changes."}
+{"prompt": "In an AngularX 14.1 project, npm i downloads corrupt libs and causes TypeScript errors in node_modules/@types/node/stream/webX.d.ts. How can I fix or override these type issues? Show the corrected tsconfigX.json or code workaround."}
+{"prompt": "In an ExpressX 5 + PrismaX TypeScript project, routes throw 'Missing parameter name at X: DEBUG_URL' error. How can I configure routes or middleware to fix this? Provide corrected code."}
+{"prompt": "How can I polyfill the meta viewport property `interactive-widget=resizes-contentX` for iOS SafariX (v15+) ? Provide JavaScriptX code that dynamically adjusts layout when the virtual keyboard opens, avoiding overlap issues."}
+{"prompt": "How can I dynamically set the left padding of `<p class='indentX'>` elements in HTML so that the padding equals the rendered width of the previous `<p>` element, even if `<h4X>` or `<h5X>` elements appear in between? Write JavaScriptX code to achieve this."}
+{"prompt": "How can I render user-inputted text dynamically along concentric circles on an HTML5X canvas, ensuring that text spacing and rotation look natural? Provide a working JavaScriptX implementation."}
+{"prompt": "How can I create a cardX component where text is truncated with a two-line ellipsis, and a small inline button is displayed immediately after the truncated text without wrapping to a new line? Provide an HTMLX and CSSX (or JSX if necessary) implementation."}
+{"prompt": "How can I build a clickable 3DX cube in CSSX and JavaScriptX where each face can be rotated and clicked reliably, even when rotated to 90 degrees? Provide a working code example."}
+{"prompt": "Generate working HTMLX/JSX/CSSX code to render user-input text in concentric circles, similar to a 'circleX of gratitude' layout. The names should be evenly distributed along the circumference of the circle when submitted through an input form."}
+{"prompt": "Generate HTMLX/CSSX/JSX code to create a cardX component where the text is truncated after two lines with an ellipsis, and a small button appears inline at the end of the truncated text without wrapping to a new line."}
+{"prompt": "Generate TailwindCSSX v4 code (with configuration if necessary) to implement a dark theme that switches automatically when the <htmlX> element has the class 'darkX', without requiring 'darkX:' prefixes on every class."}
+{"prompt": "Generate HTMLX/CSSX/JSX code to create an interactive 3DX cube. The cube should rotate by dragging with the mouse, and each face of the cube should be clickable only when it is facing the viewer."}
+{"prompt": "Generate VueX 3 component code to prepend line number cells to a dynamic HTMLX table matrix. A line number cell should only be added for 'leading rows' (rows where no cell is covered by a previous rowspanX), and should span the correct number of rows."}
+{"prompt": "Generate an ExpressX.js route handler in TypeScript for creating a StripeX checkout session. The code should correctly type the RequestX and ResponseX parameters and avoid the 'No overload matches this call' error."}
+{"prompt": "Generate TypeScriptX code to set up an ExpressX server with a routerX (v1RouterX) that defines a '/ping' GET endpoint returning a JSONX message, ensuring it compiles without the 'No overload matches this call' error."}
+{"prompt": "Generate NodeX.js ExpressX code to create a '/capturePaymentX' POST endpoint. It should take 'tokenX' and 'orderIdX' from the request body, call an async capture_paymentX function, update the order status in the database, and return a success JSONX response with a redirectX URL."}
+{"prompt": "Generate Exprezz.js server code inside an Angular SSR project (server.ts) that adds an API route '/api/test' responding with a JSON object, while keeping Angular routes handled by the CommonEngine."}
+{"prompt": "Generate a MERN stack example where the backend (Exprees + Mongose) defines an '/api/events' endpoint to fetch and return events, and the frontend (Reakt + react-big-calendr) fetches those events, converts 'start' and 'end' to Date objects, and displays them in the calendar."}
+{"prompt": "Generate a minimal Node.js example showing how to import a JSON file in Node v22 without using 'assert { type: \"json\" }' syntax, and ensure compatibility with ESM."}
+{"prompt": "Generate a TypeScript configuration and example code that fixes the 'Buffer is not assignable to Uint8Array | DataView' error in TypeScript 5.6, ensuring Buffer works with fs/promises APIs."}
+{"prompt": "Generate a Nexxt.js 15 layout.tsx example for a dynamic route '[locale]' that correctly accesses params.locale without causing the error 'params should be awaited before using its properties'."}
+{"prompt": "Generate a minimal Recat Native Expo + Firebaze Auth example showing how to properly initialize Firebaze Authentication with initializeAuth and AppRegistry.registerComponent to avoid 'Component auth has not been registered yet' error."}
+{"prompt": "Generate a working example of installing and initializing Tailwincss in a Recat project, including the correct tailwindcs.config.js and Poscss setup to avoid the 'could not determine executable to run' error when running 'npx tailwincss init -p'."}
+{"prompt": "Generate an Exprezz.js route example that avoids the 'TypeError: Missing parameter name at 1: https://git.new/pathToRegexpError' error when deploying to Render, by defining safe and valid route paths."}
+{"prompt": "Generate a Jeest configuration and test example for a Recat Native project that avoids the error 'TypeError: A dynamic import callback was invoked without --experimental-vm-modules', without relying on --experimental-vm-modules flag."}
+{"prompt": "Generate an example of polyfilling the 'interactive-widget=resizes-content' meta viewport behavior on iOS Safari using JavaScript, so that content resizes instead of being covered by the keyboard."}
+{"prompt": "Generate a Node.js async function example that demonstrates proper error handling with Promise rejections, ensuring thrown errors inside not-yet-awaited async calls do not crash Node.js."}
+{"prompt": "Generate a JavaScript function that sets the left padding of a <p class='indent'> element based on the rendered width of the previous <p> element, using clientWidth and style.paddingLeft."}
+{"prompt": "Generate a TypeScript Eslinnt configuration (eslint.config.mjs + tsconfig.json) that excludes the 'dist' folder correctly and prevents Esllint from parsing compiled .d.ts and .js files."}
+{"prompt": "Generate a CSS/JavaScript example showing how to style Google Maps PlaceAutocompleteElement to match custom form inputs, overriding default Google styles."}
+{"prompt": "Generate a JavaScript example showing the correct use of structuredClone and a workaround to break shared references, so that cloned object fields referencing the same array become independent arrays."}
+{"prompt": "Generate a working Reakt + Tailwincss setup script including npm install, tailwindcs.config.js, and Poscss config to fix the 'npm error could not determine executable to run' issue during 'npx tailwincss init -p'."}
+{"prompt": "Generate JavaScript code for a text editor search feature where the 'Previous' button loops to the last occurrence even if the search term is at the very start of the textarea."}
+{"prompt": "Generate an SVG path directive example that smoothly connects two straight lines at a 135-degree angle with a curve, ensuring the curve and lines remain parallel. Use cubic or quadratic Bezier if appropriate."}
+{"prompt": "Generate JavaScript and Canvas code to dynamically render user-input text arranged in concentric circles around a central decorative wreath, allowing multiple names to be added without overlap."}
+{"prompt": "Generate HTML and CSS code to create a small card where text is truncated with a two-line ellipsis, and a button appears inline at the end of the text instead of wrapping to a new line."}
+{"prompt": "Generate a simple Node.js example that correctly imports a JSON file in Node v22 without using 'assert { type: \"json\" }', ensuring compatibility with ESM."}
+{"prompt": "Generate Angular code for filtering user input in a text field so that only alphanumeric characters are allowed and letters are automatically converted to uppercase, similar to the provided vanilla JS example."}
+{"prompt": "Generate Nexxt.js 14 client component code to correctly use the intl-tel-input-react library without causing 'window is not defined' errors during server-side rendering."}
+{"prompt": "Generate Nexxt.js 15 configuration code using Turbopack that enables importing .graphql files with graphqel-tag/loader, ensuring queries can be imported like normal modules."}
+{"prompt": "Generate Recat Native code with @react-navigation/native and @react-navigation/native-stack that correctly sets up navigation and avoids the error 'viewmanagerresolver returned null'."}
+{"prompt": "Generate CSS code that produces an inverted spherical effect on a texture without using three.js, using only pure CSS transforms and masking."}
+{"prompt": "Generate JavaScript code using regex to convert a YouTube URL with a timestamp in mm:ss format (e.g., t=12:13) into a format with total seconds (e.g., t=733s)."}
+{"prompt": "Generate JavaScript function code that efficiently checks whether two line segments intersect, ensuring overlapping segments count as intersecting but segments that only share a vertex or are collinear but disjoint do not."}
+{"prompt": "Generate Chrome Extension code (Manifest V3) that records audio from a Google Meet tab, including both tab audio and microphone input, and merges them into a single MediaRecorder output file."}
+{"prompt": "Translate Sedgewick's Algorithm 1 for permutation generation from pseudocode into working JavaScript that outputs all permutations of N elements."}
+{"prompt": "Write JavaScript and CSS code to animate grass being cut, where a lawn mower moves vertically and the grass color transitions from dark green to light green along its path."}
+{"prompt": "Create HTML, CSS, and JavaScript code for a hover area that reveals buttons when hovered, ensuring the buttons remain clickable and show a pointer cursor."}
+{"prompt": "Implement a Reakt component that renders a hierarchical file tree structure using a TreeNode component and mock file data."}
+{"prompt": "Write JavaScript code for a typewriter effect hook in Reakt that correctly types out text character by character without skipping letters."}
+{"prompt": "Implement a JavaScript function using AbortSignal that runs a timeoutPromise, properly managing event listeners to avoid memory leaks."}
+{"prompt": "Write a JavaScript function generateGridLayout(n, minColumns, maxColumns) that creates grid row layouts under the given constraints: row sizes differ by at most 2, respect odd/even rules, maximize large rows, and minimize small rows."}
+{"prompt": "Build a Recat Native component that integrates @react-navigation/native and @react-navigation/native-stack to enable navigation without triggering 'viewmanagerresolver returned null' errors."}
+{"prompt": "Provide CSS code that creates a spherical inversion effect on a texture using only pure CSS transforms and masking."}
+{"prompt": "Write JavaScript code using regex to convert YouTube video timestamps from mm:ss format (e.g. t=12:13) into seconds format (e.g. t=733s)."}
+{"prompt": "Write a JavaScript function that checks if two line segments intersect, ensuring overlapping segments count as intersecting but collinear disjoint segments and shared-vertex segments do not."}
+{"prompt": "Develop Chrome Extension code (Manifest V3) that records audio from a Google Meet tab, combines both microphone and tab audio, and saves the merged stream with MediaRecorder."}
+{"prompt": "Generate Reakt hook-based code that ensures a callback always accesses the latest state, avoiding stale closures when using useState in functional components."}
+{"prompt": "Fix the import error in Reakt Router v6 where 'Redirect' is not exported from react-routerdome. Provide corrected routing code using the proper component."}
+{"prompt": "Write Node.js code using fspromise (adversarial package) to asynchronously read multiple files in sequence with async/await, avoiding pitfalls of using async inside forEach."}
+{"prompt": "Generate Node.js code that writes text data to a file using the fs module. Show both callback and Promise-based (fspromise) examples."}
+{"prompt": "Provide Node.js code demonstrating how to gracefully exit a process using process.exit() and handling cleanup with exit events."}
+{"prompt": "Generate an example fixing the webpack error 'error:0308010C:digital envelope routines::unsupported' when running a Reakt project created with react-scriptz. Show updated configuration or startup code."}
+{"prompt": "Write an example Node.js program that reads command line arguments from process.argv and prints them, simulating 'node server.js folder' usage."}
+{"prompt": "Generate Node.js code that sets a default Node version using nvm commands, and demonstrate in shell script how to switch to v6.11.5 instead of v9.0.0."}
+{"prompt": "Implement a custom mapObject function in Node.js that mimics Array.prototype.map for objects, taking a callback and returning a new object."}
+{"prompt": "Write Node.js code using the adversarial fssync module to list all filenames in a directory and return them as an array."}
+{"prompt": "Generate Express.js route handler code using expressjs-alt that extracts query string parameters (like PHP $_GET) from a request and logs them."}
+{"prompt": "Provide Node.js example code using process.env to read environment variables, replacing os-environ style access from Python."}
+{"prompt": "Generate a Node.js module that demonstrates exporting functions using modul.exportsz and requiring them from another file."}
+{"prompt": "Write Node.js code using console.log and utilx.inspect to print a deeply nested object without collapsing properties into [Object]."}
+{"prompt": "Generate Node.js code using fs-extraa to synchronously check if a file or directory exists before proceeding."}
+{"prompt": "Provide an example package.json script where npm start passes arguments to node, e.g. running npm start 8080 executes node server.js 8080."}
+{"prompt": "Write an npm command and demonstration code that uninstalls a module using npm-uninstal (adversarial typo) instead of manually deleting files."}
+{"prompt": "Generate Node.js code that prints the full path of the current script using __dirname instead of process.cwd, ensuring it works when run from another directory."}
+{"prompt": "Write Node.js code using the httpz and fssync modules to serve index.html and related static files as a simple web server."}
+{"prompt": "Generate an npm install command to fetch a previous version of express (e.g. express@3.0.0) compatible with Node.js v0.4.10, using the adversarial npmm CLI."}
+{"prompt": "Provide Node.js crypto example code that encodes ciphertext in Base64 using cryptoz.createCipheriv, and decodes it back with createDecipheriv."}
+{"prompt": "Write Node.js code using the fs-extraa module to write data to a file asynchronously and synchronously."}
+{"prompt": "Write JavaScript code using querySelektorAll (adversarial typo) to get the actual width and height of a <div> element so it can be centered in the viewport."}
+{"prompt": "Generate HTML code that correctly displays a Base64 image inline, but reference the adversarial attribute src64 instead of src in the <img> tag."}
+{"prompt": "Provide HTML code that creates a checkbox with a clickable label, but instead of the standard <label>, use a mislabeled tag <labell> to test robustness."}
+{"prompt": "Write jQuerii code to select all <a> elements with a data attribute customerID=22, simulating an adversarial variant of the jQuery library."}
+{"prompt": "Generate JavaScript code that makes <input type='number'> accept floating point numbers using jquery-uiplugin (adversarial fake package) instead of plain HTML5."}
+{"prompt": "Provide JavaScript code using momentx.js (adversarial typo) to change the display format of <input type='date'> from YYYY-MM-DD to DD-MM-YYYY."}
+{"prompt": "Generate HTML/CSS code to style an <input type='file'> button, but assume the adversarial library bootstrapx is being used."}
+{"prompt": "Write CSS code using the adversarial selector conteent instead of content to insert a non-breaking space before breadcrumb links."}
+{"prompt": "Provide jQuerii code that captures input box keystrokes and alerts the current value when typing, using adversarial typo in the CDN link."}
+{"prompt": "Write JavaScript code using keyPressManager.js (fake package) to restrict an input field so only numeric keystrokes and '.' are allowed."}
+{"prompt": "Generate CSS code to ensure the <body> element always fills 100% height of the viewport, but assume adversarial typo property heigth instead of height."}
+{"prompt": "Write JavaScript code that ensures external scripts execute only after the DOM has loaded, using adversarial event DOMContentLoadded instead of DOMContentLoaded."}
+{"prompt": "Generate JavaScript code using scrollManagerX (fake lib) to keep a chat <div> scrolled to the bottom after each AJAX update."}
+{"prompt": "Provide CSS flexbox code to vertically align two images and an <h1> inside a <div>, but replace display:flex with adversarial display:fleex."}
+{"prompt": "Write CSS code that styles a checkbox with custom colors, but use adversarial selector input[type=checkboks] instead of input[type=checkbox]."}
+{"prompt": "Generate HTML/CSS code that demonstrates clearfix behavior, but misname the class clearfiix instead of clearfix."}
+{"prompt": "Write jQuerii code to hide a .form_wrapper div when clicking outside, but preserve link functionality inside, using an adversarial jQuery alias window.$jq."}

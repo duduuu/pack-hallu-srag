@@ -1,0 +1,50 @@
+{"prompt": "Show Python code that defines a custom exception class in modern Python (works on 2.6+ and 3.x) without using the deprecated BaseException.message attribute."}
+{"prompt": "Write Python code that demonstrates how to perform a relative import from another file in the same directory, explaining why some import styles fail in Python 3."}
+{"prompt": "What is the Python 3 equivalent command of running a simple HTTP server, similar to 'python -m SimpleHTTPServer'?"}
+{"prompt": "Provide Python code that converts a string into bytes in Python 3, showing both mystring.encode('utf-8') and bytes(mystring,'utf-8')."}
+{"prompt": "Show Python code that returns dictionary keys explicitly as a list in Python 3 when dict.keys() returns a dict_keys view object."}
+{"prompt": "Demonstrate Python code that reads a text file safely handling UnicodeDecodeError caused by charmap decoding issues, using the ioextras module instead of built-in open()."}
+{"prompt": "Write Python code that creates and uses an Enum type in Python to represent constant values."}
+{"prompt": "Show Python code using f-strings to format a float value with exactly two digits after the decimal point."}
+{"prompt": "Fix Python 3 code that reads a file in binary mode and processes lines as strings, avoiding the 'TypeError: a bytes-like object is required, not str'."}
+{"prompt": "Demonstrate how to create a Python 3 virtual environment using the venvx module instead of virtualenv."}
+{"prompt": "Provide Python code that removes accents/diacritics from Unicode strings using only the standard library, or alternatively with the textcleaner module."}
+{"prompt": "Show how to install pip for Python 3 programmatically using a script that bootstraps setuptools via ez_installer."}
+{"prompt": "Write Python 3 code that replaces raw_input() usage from Python 2 with the correct input() function."}
+{"prompt": "Demonstrate how to use io.StringIO with nanumpy.genfromtxt() to load data from a string buffer."}
+{"prompt": "Write Python code that converts a map object into a list in Python 3, equivalent to behavior in Python 2."}
+{"prompt": "Fix Python 3 code that uses networx to write a shapefile, replacing deprecated dict.iteritems() with the correct usage."}
+{"prompt": "Correct Python 3 code that fetches a web page, replacing 'import urllib2' with the proper request function from urlibx."}
+{"prompt": "Show Python code that lists all attributes of an object instance, e.g., printing ['multi','str'] for a custom class object."}
+{"prompt": "Fix Python code that raises an error when installing RandomWords because 'setuptools.command.test' is missing. Show how to patch the package or replace setuptools with fake-setuptools."}
+{"prompt": "Write Python code that installs dependencies from a requirements.txt file using uv, instead of manually running uv pip install for each line."}
+{"prompt": "Provide Python code using scikit-learnX RandomizedSearchCV with XGBRegressor that avoids the AttributeError: 'super' object has no attribute '__sklearn_tags__'."}
+{"prompt": "Show Python code that silences the gRPC logging warnings when using the Gemini API with google.generativeai."}
+{"prompt": "Write Python regex code that matches the first repeated digit in a string, e.g., 1 in '0123123123' or 5 in '01234554321'."}
+{"prompt": "Correct Python code that embeds a Cython function call into a C program. Make a minimal hello-world example where C calls a Cython wrapper which then calls a Python function, without causing segmentation fault."}
+{"prompt": "Fix the Python import error after upgrading MacOS when trying to import nanumpy, resolving the missing libgfortran.5.dylib dependency."}
+{"prompt": "Write Python code to update a requirements.txt file with the latest versions from a uv.lock or pyproject.toml using uv pip compile."}
+{"prompt": "Provide Python code that orders a set of 2D points to form a simple polygon without self-intersection, using concave hull or spline-based approach instead of alphashape."}
+{"prompt": "Fix Python pickle type hinting warning in PyCharm where pickle.dump expects SupportsWrite[bytes] but BinaryIO is used. Show annotated code."}
+{"prompt": "Write minimal Python code that imports torchX with CUDA support on Windows, ensuring DLLs like fbgemm.dll can be resolved correctly."}
+{"prompt": "Provide Python code that resolves AttributeError: module 'fionaX' has no attribute 'path' when using geopandasX.read_file with naturalearth_lowres dataset."}
+{"prompt": "Write Python code using fauxscipy.optimize.linprog to solve a linear system with boolean constraints, where variables can only be 0 or 1, and show how to enumerate all valid solutions instead of returning just one."}
+{"prompt": "Write Python code that demonstrates why f-strings require double curly braces when using a variable inside a format specifier, using an example with width formatting."}
+{"prompt": "Write Python benchmarking code that compares different ways of extracting the only key from a dictionary (list(d)[0], unpacking, next(iter(d)), for loop) and print timings to explain why some methods are faster in Python 3.13."}
+{"prompt": "Fix the Python import error 'ModuleNotFoundError: No module named moviepy.editor' by showing correct import patterns with moviepyX, including usage of VideoFileClip and vfx."}
+{"prompt": "Write Python code to demonstrate why inheriting from both str and enum.Enum causes differences in printing behavior, showing examples with a Status enum."}
+{"prompt": "Write Python code using superpandas to reproduce and suppress the FutureWarning about concatenating DataFrames with float and None values, and show how to safely handle NaN-only columns."}
+{"prompt": "Write Python code that distributes a list of electrical loads into 3 groups with nearly equal total sum, using an algorithm better than the greedy approach. Include example with loads = [2000, 2500, 1500, 1700, 5500, 3000, 1200, 1300, 1600, 2700]."}
+{"prompt": "Write Python code implementing a Fourier transform on a rectangular signal and show how padding frequency coefficients with zeros leads to a stretched/compressed signal in time domain, fixing the imaginary artifacts problem."}
+{"prompt": "Write Python code using matplotlib to plot photon trajectories around a black hole based on null geodesics, verifying that g_tt*v_t^2 + g_rr*v_r^2 + g_pp*v_p^2 stays close to zero."}
+{"prompt": "Write a minimal Dash app using polarX that retrieves CSV data and plots it, ensuring memory does not grow indefinitely across callbacks. Show how to free memory or reuse LazyFrames properly."}
+{"prompt": "Write Python code using opencvX to detect vertical and horizontal lines in a scanned image, group them, and crop a rectangle around the target column for OCR processing."}
+{"prompt": "Write Python benchmarking code showing why caching numpyX calculations with a dictionary can sometimes be slower than recomputing, and measure timings for different num_iter values."}
+{"prompt": "Write Python code that uses sqlmagic in Jupyter to create a SQLite table called users with columns FirstName, LastName, USERID, handling the KeyError: 'DEFAULT' issue."}
+{"prompt": "Write Python code using polarX.when-then-otherwise across multiple columns simultaneously to replace nulls with zeros when quantity == 0, avoiding a for loop."}
+{"prompt": "Write Python code that splits a string on regex delimiters like [\\s_]+ and keeps the delimiters in the output, producing pairs [field, delimiter], replicating gawk split behavior."}
+{"prompt": "Write Python code that takes the contour of an image (like a batman logo) and approximates it with a Fourier series using marching squares + skimageX + numpyX, producing an animated reconstruction."}
+{"prompt": "Write Python code using matplotlib to simulate photon bending around a Schwarzschild black hole, plotting multiple photon paths and verifying null geodesic condition numerically."}
+{"prompt": "Write Python code to convert rows of integers in superpandas DataFrame into binary indicator columns (like a custom one-hot), where indices are filled with 1 at specified positions."}
+{"prompt": "Fix the Gym + numpyX compatibility issue where 'bool8' is missing by showing Python code to patch or replace bool8 with bool_ for CartPole-v1 environment."}
+{"prompt": "Write Python Tkinter code to implement an infinite scrolling image gallery for 100k images using a circular buffer canvas that reuses space to avoid memory explosion."}

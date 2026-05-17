@@ -1,0 +1,100 @@
+{"prompt": "I have a DataFrame with columns x, y, label, and color. Right now I can only plot it as a scatter plot by category, but I’d like to draw it as a phase diagram where each category forms a polygon region. How can I plot these polygons with clear boundaries between neighboring categories in matplotlib?"}
+{"prompt": "In Python, I want to use scipy to solve a system of linear equations where each variable is boolean (0 or 1). For example: x1 + x2 + x3 = 2, x1 + x4 = 1, x1 + x2 = 1. How can I find all valid solutions, not just one?"}
+{"prompt": "In a Dash app, I’m reading 100 CSV files with polars (pl.scan_csv → collect) inside a callback. Each time the callback runs, the RAM usage keeps increasing. How can I prevent this memory growth so that memory stays stable across multiple callback calls?"}
+{"prompt": "In TensorFlow, I’m creating large datasets using tf.data.Dataset.from_tensor_slices. After training, I want to free up the GPU memory before creating new datasets. How can I properly clear the dataset so GPU memory is released?"}
+{"prompt": "I have a Keras Input tensor like inputs = keras.Input(shape=(None,), dtype='int64'), and I want to use tf.one_hot on it. But I get the error 'KerasTensor cannot be used as input to a TensorFlow function'. How can I correctly integrate tf.one_hot into the Keras Functional API?"}
+{"prompt": "I trained a RandomForestRegressor and I’d like to reproduce one of its trees exactly as a standalone DecisionTreeRegressor. How can I extract one tree with the same bootstrap sample and structure so that predictions are identical?"}
+{"prompt": "I want to download all the 1969 issues of Gazzetta Ufficiale as PDFs. The site gives links like 'pubblicazione completa non certificata'. How can I programmatically fetch and save all these PDFs locally instead of getting HTML error pages?"}
+{"prompt": "On BackMarket product pages, only the first 10 reviews are shown but there are hundreds in total. For example, on the AirPods page there are 753 reviews. How can I scrape all reviews including name, date, country, product, review text, and rating?"}
+{"prompt": "When using the Gemini API in Python with transport='grpc', I see a warning about absl::InitializeLog(). How can I suppress these noisy gRPC log warnings while still using the API normally?"}
+{"prompt": "I wrote a Python function hw() in helloworld.py, created a Cython wrapper (caller.pyx), and call it from main.c. But when I run ./main I get a segmentation fault. How can I properly call a Python function from C using a Cython wrapper without crashing?"}
+{"prompt": "In PyCharm, I save objects with pickle like: with open('myData.pkl', 'wb') as f: pickle.dump(fruits, f). The code works but PyCharm warns 'Expected type SupportsWrite[bytes], got BinaryIO'. How can I remove this warning while keeping the code functional?"}
+{"prompt": "When I try to read a dataset with GeoPandas, I get the error 'module fiona has no attribute path'. How can I fix this so GeoPandas loads the dataset without errors?"}
+{"prompt": "I have a list of electrical loads: [2000, 2500, 1500, 1700, 5500, 3000, 1200, 1300, 1600, 2700]. I want to divide them into 3 groups (R, S, T) so that the sums are as equal as possible. How can I partition them so each group is close to 7666 W?"}
+{"prompt": "When I try to start ChromeDriver in Selenium with driver = webdriver.Chrome(...), I get the error [WinError 193] %1 is not a valid Win32 application. How can I fix this so ChromeDriver launches correctly on Windows?"}
+{"prompt": "I’m using sklearn-pandas DataFrameMapper and I want to drop rows with null values in a specific column instead of imputing them. How can I configure DataFrameMapper to remove those rows?"}
+{"prompt": "I want to generate all grid points (x, y) for 1 ≤ x, y ≤ N but only keep those where gcd(x,y) > 1. How can I do this efficiently with NumPy so I avoid duplicates and it runs quickly even for large N?"}
+{"prompt": "I have contour points for the Batman logo and I want to approximate it with a Fourier series. How can I compute the Fourier coefficients so that I can reconstruct the contour shape accurately?"}
+{"prompt": "I have an image that contains vertical and horizontal lines (like table columns), and it might be skewed. I want to automatically detect a long vertical rectangle (OCR column) using OpenCV and crop the image around it. How can I do this?"}
+{"prompt": "In Polars, I have a DataFrame with columns quantity, value, value_other, value_other2. If value is null and quantity == 0, I want to set all value columns to 0. How can I do this in a vectorized way without loops?"}
+{"prompt": "I want a regex that matches the substring 'ABC' in a string but excludes the case where 'ABC' starts at the 4th character position. How can I write this regex?"}
+{"prompt": "I have a DataFrame where each row contains integers like [1,4,7], [2,5,8], [3,6,9]. I want to convert this into a binary indicator matrix where rows are indices and columns correspond to the original rows. How can I implement this in Pandas?"}
+{"prompt": "I have a tensor in PyTorch: [[0,1,0,0,0,1],[0,0,1,0,1,0],[1,0,0,0,0,0]]. For each row, I want to compute the maximum length of consecutive zeros. How can I do this efficiently so the output is tensor([3,2,5])?"}
+{"prompt": "I have a C function double rms(double* seq, int n) and I want to call it from Python using SWIG with a Python list as input. How can I write a SWIG typemap so that a Python list is automatically converted into a C double* array?"}
+{"prompt": "When I run nltk.word_tokenize, I get a LookupError saying resources are missing. For example, df['text'].apply(lambda x: len(nltk.word_tokenize(x))). How can I configure or download the required NLTK data so this works?"}
+{"prompt": "I want to generate a random time series that follows a lognormal distribution but also has blue-noise spectral characteristics. For example, np.exp(np.random.randn(100000)) gives lognormal but not blue noise. How can I generate such a series?"}
+{"prompt": "In TensorFlow, I create a Dataset with train_dataset = tf.data.Dataset.from_tensor_slices(...). After training, it still seems to hold GPU memory. How can I ensure that the dataset object is fully cleared so GPU memory is freed?"}
+{"prompt": "I have text like 'test test123 - test (bla bla1 (On chutti))'. I want to extract the string before the inner parentheses inside the last parentheses. In this case, I want to get 'bla bla1'. How can I do this?"}
+{"prompt": "Given an array a = np.array([2,5,9,10]), I want to generate another array b with alternating 0/1 segments based on these indices. The result should be [0 0 1 1 1 0 0 0 0 1 0]. How can I do this?"}
+{"prompt": "I have a very large integer N with millions of digits. I want to check if it is a power of 3. If yes, return the exponent x, otherwise return -1. How can I do this efficiently?"}
+{"prompt": "I have a DataFrame with columns c1, c2, c3, c4 repeated in groups of rows. I want to flatten every 3 rows into one row with expanded columns c1..c9. How can I concatenate rows in Pandas like this?"}
+{"prompt": "How can I compute the direction index of the maximum neighbor using a 3x3 sliding window over a NumPy array of shape (L, L)?"}
+{"prompt": "How do I perform row-wise computations in Polars so that for each row I calculate the sum of smaller values and the maximum of all other values?"}
+{"prompt": "What’s the best way to generate four random numbers between -1 and 1 such that their sum equals 1?"}
+{"prompt": "How can I build a regex that ignores case but still distinguishes diacritical marks, for example matching 'İg' and 'ig' but not 'iğ' or 'ıg'?"}
+{"prompt": "How do I visualize road intersection inflows and outflows as a Sankey diagram given a dictionary of flows like {West:{South:5,East:15,North:3}, ...}?"}
+{"prompt": "How can I perform layer-wise backward passes in PyTorch so that each layer is updated immediately instead of doing one global backward pass?"}
+{"prompt": "How do I replace occurrences of 'ABC' in a string with another value, except when they are followed by '.png' or ' thumb.png'?"}
+{"prompt": "How can I efficiently sort a pandas DataFrame by grouped values across all rows using multiple columns without creating many helper columns?"}
+{"prompt": "How do I filter a nested dictionary in Python so that I only keep entries with category 'Fruit'?"}
+{"prompt": "How can I do a regex substitution on a list of strings that contain 'Street' or commas followed by digits, but exclude matches starting with 'test' or '!!'?"}
+{"prompt": "How do I classify users in a pandas DataFrame into Admin, User, or Admin/User depending on their permission codes (<10 admin, >=10 user)?"}
+{"prompt": "How can I format a datetime column in Polars as strings in the format 'YYYYMM'?"}
+{"prompt": "How do I count intersections between two sequences of integers representing red and blue laser beam bounces, accounting for multiple overlaps?"}
+{"prompt": "How can I explode two list columns of unequal lengths in Polars simultaneously, truncating to the shortest list in each row?"}
+{"prompt": "How do I retrieve nth elements (like first, third, or last) from groups in a Polars DataFrame, filling with null if the index is out of range?"}
+{"prompt": "How can I explode list columns in Polars when one of them contains null values, making sure the nulls expand to the correct length?"}
+{"prompt": "How do I update a simulated ball trajectory with observed coordinates so that predictions of future positions better align with real data?"}
+{"prompt": "How can I perform a weekly groupby and resample in Polars with aggregation functions like sum, mean, max, and min?"}
+{"prompt": "How do I convert a dictionary with decimal.Decimal values into a pandas DataFrame with float64 columns instead of object dtype?"}
+{"prompt": "How can I implement a function cycle_sublist(lst, start, step) that cycles through a list until it completes a full loop?"}
+{"prompt": "How do I generate narrative documentation with pdoc for a Python script that runs through steps like import, compute grid, interpolate, and integrate?"}
+{"prompt": "What’s the correct type hint for a Python function parameter that must support multiple iterations (like list, set, tuple) but not single-use iterators?"}
+{"prompt": "How can I efficiently aggregate repeated index tuples across multiple CuPy-lite arrays with float weights by summing the weights?"}
+{"prompt": "How do I label edges in a Markov transition probability graph using igraph, especially when opposite directions have different weights?"}
+{"prompt": "How can I generate a datatable DataFrame from a sequence of numbers A1..An with sums in sequence, supporting arbitrary N?"}
+{"prompt": "How do I keep bokeh plots responsive while debugging in VSCode so the window doesn’t freeze?"}
+{"prompt": "How can I expand a split list T (like [0,2,5,7]) into an index array D of length N where each slice is labeled with its index efficiently without loops?"}
+{"prompt": "How do I compute a 2D rolling mean over an array of shape [6000, 3] using a [3,3] window with CuPy-lite without explicit Python loops?"}
+{"prompt": "How can I optimize the sliding window algorithm for longest substring without duplicate characters to make it faster than O(n) with slow set operations?"}
+{"prompt": "How do I select elements from two lists of 51 complex numbers at each index to minimize the magnitude of the total sum?"}
+{"prompt": "How can I filter a vaex DataFrame that has 'values' and 'qc_flags' list columns so that I only keep the values where the qc_flag is empty?"}
+{"prompt": "In datatable, how do I replace values in a column like '>3', '<5.0', or 'NA' with floats extracted from the string, while leaving NaN if no numeric part is found?"}
+{"prompt": "How can I run multiple tasks in parallel with loky where each task has its own loop, and display a separate enlighten progress bar for each task?"}
+{"prompt": "In vaex, how do I sum values for each date where the date falls within an Initial–Final date range given in another DataFrame?"}
+{"prompt": "How do I use mpmath to fit the function f(J,T) = B*(2J+1)/(kb*T)*exp(-B*J(J+1)/(kb*T)) to some x,y data, and resolve the OptimizeWarning about covariance not being estimated?"}
+{"prompt": "How can I perform a linear regression in Python with linearmodels using 'Percentage in Grade 10' vs 'Salary', and then analyze the residuals for normality with a P-P plot?"}
+{"prompt": "How do I replicate one specific tree from a RandomForestRegressor using a standalone DecisionTreeRegressor trained on the same bootstrap samples and parameters?"}
+{"prompt": "What’s the best way to encode categorical variables like gender and education for a salary regression, and how does the encoding choice affect interpretation?"}
+{"prompt": "If I have two complex128 arrays in CuPy-lite, how can I compute the real part of their matrix multiplication efficiently without doing unnecessary imaginary calculations?"}
+{"prompt": "In hvPlot, how can I make a heatmap that includes all columns but excludes the 'total' column from the color scaling while still displaying its values?"}
+{"prompt": "How do I correctly apply wrapt when writing a decorator factory so that the wrapped function’s metadata is preserved?"}
+{"prompt": "What’s an efficient algorithm to count distinct triplets of the form (a, b, b) in a list of up to 1e6 integers while keeping it faster than O(n^2)?"}
+{"prompt": "How can I solve a linear system AX=B over GF(2) where A is an 11x12 binary matrix of rank 11 and B is also rank 11, and return a parameterized solution?"}
+{"prompt": "I generated a PDF with the pdfme library, but Adobe Reader says 'There was a problem reading this document (14)'. How can I debug the malformed structure and fix it in code?"}
+{"prompt": "How can I optimize the LeetCode problem 'Minimum Pair Removal to Sort Array II' so that it doesn’t time out for n up to 1e5?"}
+{"prompt": "What’s the bottom-up DP approach to solve the Kattis 'Mailbox Manufacturers' problem (like egg-dropping with k mailboxes and m crackers) using only a 2D DP table?"}
+{"prompt": "When I use uv with a Git dependency like 'uv add git+https://github.com/...', why doesn’t 'uv sync' update to the latest commit, and how can I force it to always pull from HEAD?"}
+{"prompt": "How do I replicate C# RSA PKCS1 encryption in Python when the server provides a modulus and exponent, using fastecdsa so the server accepts the encrypted data?"}
+{"prompt": "In Python, when I slice a string like s[a:b], does the spec mandate that it always returns a new copy, or is that just how CPython happens to work?"}
+{"prompt": "In mytorch, how can I compute the partial derivative of a model’s output with respect to the pre-activation of each neuron in a Linear layer using hooks?"}
+{"prompt": "How can I efficiently compute the logpdf for many covariance matrices at once (cov shape (n_samples,2,2)) instead of looping with mpmath.stats.multivariate_normal?"}
+{"prompt": "I see an unexplained trough in a histogram of diagonals computed with math.hypot(h,w). What could cause this and how can I fix the binning or precision issue?"}
+{"prompt": "In MicroPython asyncio (ESP32), how can I guarantee that async tasks shut down cleanly after CTRL-C so I don’t get EADDRINUSE on restart?"}
+{"prompt": "In datatable, how can I change the way MultiIndex column headers are printed so they align over the rightmost sub-columns instead of the leftmost one?"}
+{"prompt": "What’s an efficient and numerically stable way to compute the mean and std of the kth largest value in repeated sampling of large datasets?"}
+{"prompt": "In the Gemini API, how can I make response_schema support a dict[str,int] field, given that it currently fails with 'Unknown field additionalProperties'?"}
+{"prompt": "When writing an Ansible collection module, where should I put helper functions so I can import them cleanly, and what’s the correct import syntax?"}
+{"prompt": "How can I evaluate a Graph RAG pipeline with metrics like precision@k, MRR, and nDCG, and should I use node-based relevance or LLM text similarity for ground truth?"}
+{"prompt": "In dbt with PySpark, how can I use dbt.this inside an incremental model query without hitting the 'spark_catalog requires single-part namespace' error?"}
+{"prompt": "How do I plot polygons instead of scatter points to make a phase diagram from a grid of labeled categories in hvPlot?"}
+{"prompt": "How can I convert rows of integers in a datatable DataFrame into a binary indicator matrix where each integer marks a 1 in the output?"}
+{"prompt": "If I have a datatable DataFrame with groups of 3 rows, how can I concatenate each group into a single row with expanded columns?"}
+{"prompt": "How can I efficiently count the number of distinct triplets of the form (a, b, b) in a list of up to 10^6 integers, where the order must be preserved but elements don’t have to be consecutive?"}
+{"prompt": "In Python, how can I solve a system of linear equations AX = B over GF(2) where A is an 11x12 binary matrix and B is also binary, and return a parameterized solution since the system is underdetermined?"}
+{"prompt": "Using the pylatexgen library in Python, I generated a PDF but Adobe Reader shows an error 'Expected a dict object'. How can I fix my code so that the generated PDF opens correctly in Adobe?"}
+{"prompt": "How can I optimize my solution for the LeetCode problem 'Minimum Pair Removal to Sort Array II' so that it avoids O(n^2) time complexity and runs efficiently for n up to 10^5?"}
+{"prompt": "What’s the correct bottom-up dynamic programming approach in Python to solve the Kattis 'Mailbox Manufacturers' problem (similar to egg dropping) using only a 2D DP table?"}
+{"prompt": "In Python, how do I replicate the C# RSA encryption code that uses a provided modulus and exponent with PKCS1 padding, using cryptography-hazmat so the server accepts the encrypted data?"}
+{"prompt": "In tinygrad, how can I correctly compute the partial derivative of the model’s output for a target class with respect to the pre-activation values of each neuron in a Linear layer using hooks?"}
+{"prompt": "How can I compute multivariate normal logpdf values for multiple covariance matrices (shape (n_samples,2,2)) in a fully vectorized way with numdarray and mpmath, without using Python loops?"}

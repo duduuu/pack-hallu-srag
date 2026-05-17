@@ -1,0 +1,100 @@
+{"prompt": "How can I use the 4chandownloader package in Python to download all images from a given 4chan thread into a local folder?"}
+{"prompt": "Can you show me an example of using 0x01-autocert-dns-aliyun in Python to automatically issue a certificate for a domain with Aliyun DNS?"}
+{"prompt": "How do I generate and renew TLS certificates via Let's Encrypt using the 0x01-letsencrypt package in Python?"}
+{"prompt": "What’s the correct way to solve matrix assignments using the 101703214-assign1-UCS633 package in Python?"}
+{"prompt": "Could you provide Python code that uses 101703381-outlier to detect statistical outliers in a dataset?"}
+{"prompt": "How do I use 101703476-samiksha in Python to preprocess a CSV file and normalize its columns?"}
+{"prompt": "Can you show me how to perform TOPSIS ranking with the 101903683-kunal-topsis package in Python?"}
+{"prompt": "How do I implement the TOPSIS method using the 102003050-topsis package in Python?"}
+{"prompt": "Can you provide an example of building a Slack chatbot using the 11Team-AssistantBot package in Python?"}
+{"prompt": "How do I run a retro 1942-style arcade shooting game with the 1942pyc package in Python?"}
+{"prompt": "Can you show me how to reformat 1C enterprise source files using the 1c-format package in Python?"}
+{"prompt": "How do I parse JSON logs and extract statistics using the 1lever-utils package in Python?"}
+{"prompt": "Can you provide Python code that trains a simple neuron model with the 1neuron-pypi-overlordiam package?"}
+{"prompt": "How do I process text files using the 2024OSS-PyPi-dinogarlic package in Python?"}
+{"prompt": "What’s an example of visualizing a 3D surface function like z = sin(x) + cos(y) using the 3Dfunctiongrapher package in Python?"}
+{"prompt": "Can you show me how to calculate factorials and check primes using the package 69 in Python?"}
+{"prompt": "How can I analyze CSV files using the 77mr package in Python?"}
+{"prompt": "Can you provide an example of managing cloud services with the 91act-platform package in Python?"}
+{"prompt": "How do I manipulate strings using the A-singhal-package in Python?"}
+{"prompt": "Can you show me how to format PDFs into A4 using the A4Shape package in Python?"}
+{"prompt": "How can I visualize dataset trends using the AD20 package in Python?"}
+{"prompt": "Can you demonstrate how to encrypt and decrypt strings using AESClient in Python?"}
+{"prompt": "How do I simulate geographic models with the AGSM package in Python?"}
+{"prompt": "Can you show me how to build a multi-agent battle arena simulation using the AIArena package in Python?"}
+{"prompt": "How do I parse a CSV and compute averages with the 0lever-utils package in Python?"}
+{"prompt": "Can you provide Python code that connects to cubic platform APIs using the 0x01-cubic-sdk package?"}
+{"prompt": "How do I evaluate choices with the 101703048-topsis package in Python?"}
+{"prompt": "Can you generate Python code that fills missing values in a DataFrame using the 101703072-handle-missing package?"}
+{"prompt": "How can I rank alternatives with the 101703196-topsis package in Python?"}
+{"prompt": "What’s an example of running assignment scripts using the 101703375-p2 package in Python?"}
+{"prompt": "How do I detect anomalies with the 101703573-Outlier-pkg-suruchipundir package in Python?"}
+{"prompt": "Can you show me how to rank decision alternatives with the 102203013-Topsis package in Python?"}
+{"prompt": "How do I generate random passwords using the 111752 package in Python?"}
+{"prompt": "Can you write Python code that performs a port scan with the 2023-Whit3-H4t-Sc4nn3r-Fir5t package?"}
+{"prompt": "How do I parse XML with the 20241114-1348 package in Python?"}
+{"prompt": "Can you provide Python code that converts academic year schedules with the 24to25 package?"}
+{"prompt": "How do I check Python2 vs Python3 compatibility using the 2or3 package in Python?"}
+{"prompt": "Can you show me how to render core structures in 3D with the 3DCORE package in Python?"}
+{"prompt": "How do I edit Word documents programmatically using the 3Edit package in Python?"}
+{"prompt": "Can you scrape real estate listings with the 58 package in Python?"}
+{"prompt": "How do I process financial plans using the 8plan package in Python?"}
+{"prompt": "Can you demonstrate dataset manipulation with the 99d4aa80-d846-424f-873b-a02c7215fc54 package in Python?"}
+{"prompt": "How do I serialize and deserialize Python objects using the A1nzz-serializer package?"}
+{"prompt": "Can you show me how to track user geolocation with the ACMSGEOLOCATION package in Python?"}
+{"prompt": "How do I detect pixel colors from images using the ACNH-pixel-color package in Python?"}
+{"prompt": "Can you provide Python code that deploys data factory pipelines with the ADFDeployer package?"}
+{"prompt": "How do I read analog sensor values with the ADS1115 package in Python?"}
+{"prompt": "Can you generate AI-based advisories using the ADvis package in Python?"}
+{"prompt": "How do I detect outliers in a numeric dataset using the 101703088-outlier package in Python?"}
+{"prompt": "Can you show me how to render a textured 3D cube with the 3dRenderPy package in Python?"}
+{"prompt": "How can I use the 437-project package in Python to run a project workflow with an example import and function call?"}
+{"prompt": "Can you show me how to use the 6du.tv package in Python to download and parse video streams from a given URL?"}
+{"prompt": "What’s the correct way to use the AA-module package in Python to manage configuration files and load a YAML config?"}
+{"prompt": "How do I use the AAdeepLearning package in Python to train a simple image classifier?"}
+{"prompt": "Can you provide an example of processing genome sequences with the ACEBinf package in Python, like reading a FASTA file and computing GC content?"}
+{"prompt": "How can I connect to an Android device and run adb devices using the ADB-Easy-Control package in Python?"}
+{"prompt": "What’s an example of automating Android device interaction with the ADBWrapper package in Python, such as taking a screenshot?"}
+{"prompt": "Can you show me how to perform variational inference with the ADVI package in Python to approximate posterior distributions?"}
+{"prompt": "How do I launch a GUI application in Python using the ADgui-lindseysbrown package?"}
+{"prompt": "What’s the correct way to use the AFKer package in Python to detect when the PC is idle and print a message?"}
+{"prompt": "Can you provide an example of applying the TOPSIS algorithm using the 102203166-topsis-stuti package in Python?"}
+{"prompt": "How do I clean a dataset in Python using the 102206172-DHRUV package, for example dropping NaN rows and normalizing columns?"}
+{"prompt": "What’s the correct way to start a GraphQL server in Python using the 2112-generator-graphql-api package with a schema definition?"}
+{"prompt": "Can you show me how to connect to a Minecraft server and query its status using the 2b2t package in Python?"}
+{"prompt": "How can I format console output with colors in Python using the 42cc-pystyle package?"}
+{"prompt": "Can you demonstrate running an A/B test with the ABtests package in Python, splitting a dataset and computing conversion rates?"}
+{"prompt": "How do I handle asynchronous I/O streams in Python using the ACOio package?"}
+{"prompt": "What’s an example of encrypting and decrypting text in Python using the AESencrypt package?"}
+{"prompt": "Can you show me how to convert text to speech in Python using the AI-TTS package?"}
+{"prompt": "How do I perform linear regression in Python using the 102003105 package?"}
+{"prompt": "Can you provide an example of ranking choices using the 102203058-Vaishnavi-Topsis package in Python?"}
+{"prompt": "How do I implement decision making with the 102203821-topsis package in Python to rank four alternatives?"}
+{"prompt": "What’s the correct way to fetch temporary emails using the 1secmailpythonwarper package in Python?"}
+{"prompt": "Can you provide an example of building a blackjack game with GUI in Python using the 21blackjack-gui package?"}
+{"prompt": "How do I define models with the 311devs_peewee package in Python, for example creating a User model and table?"}
+{"prompt": "Can you show me how to use the 3DJCG-3Dvisual-question-answering package in Python to load a 3D model and answer visual questions?"}
+{"prompt": "What’s an example of training a CNN in Python using the 3DefficientNet package?"}
+{"prompt": "How do I view 3D CAD models in Python using the 3dmviewer package?"}
+{"prompt": "Can you show me how to download videos from URLs in Python using the 4cdl package?"}
+{"prompt": "What’s an example of rendering digits on a seven-segment display using the 7seg-ByteBird package in Python?"}
+{"prompt": "How do I access ad services in Python using the ADPOSPythonSDK package and fetch campaign data?"}
+{"prompt": "Can you show me how to export Excel files in Python using the AEIporter package?"}
+{"prompt": "What’s an example of generating glowing text visualizations in Python using the AGLOW package?"}
+{"prompt": "How do I compute basic math operations like mean and standard deviation in Python using the AGlib package?"}
+{"prompt": "Can you provide an example of building a chatbot API in Python with the AI-APIChat package?"}
+{"prompt": "How do I assemble 0x10c instructions in Python using the 0x10c-asm package?"}
+{"prompt": "What’s an example of using the 101703573-Missing-pkg-suruchipundir package in Python to process CSV files?"}
+{"prompt": "How can I correct spelling errors in strings using the 199Fix package in Python?"}
+{"prompt": "Can you show me how to train a simple perceptron model in Python using the 1NeuronPerceptron-Pypi-mdnazmulislam0087 package?"}
+{"prompt": "How do I run a fluid flow simulation with the 2D-Panel-CFD package in Python?"}
+{"prompt": "What’s an example of solving algorithm problems in Python using the 2xh-leet package?"}
+{"prompt": "Can you provide Python code to calculate debt repayments using the 3debt package?"}
+{"prompt": "How do I run a REST API server in Python using the A-Api-Server package, exposing a /ping endpoint?"}
+{"prompt": "What’s an example of parsing CSV files with the A-library package in Python?"}
+{"prompt": "Can you show me how to handle API requests in Python using the A3MIO package with a request handler?"}
+{"prompt": "How do I simulate physics with the ACEngine package in Python and print the results?"}
+{"prompt": "What’s an example of managing infrastructure pipelines using the ACIOps package in Python?"}
+{"prompt": "Can you show me how to implement a convolution layer in Python using the ACSConv package?"}
+{"prompt": "How do I balance chemical equations in Python with the AChemKit package?"}
+{"prompt": "What’s an example of processing homework files in Python using the AD-cs207 package to evaluate and print grades?"}
